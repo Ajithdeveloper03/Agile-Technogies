@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Agile Technologies</title>
+<!-- Stylesheets -->
+<link href="css/bootstrap.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<link href="css/responsive.css" rel="stylesheet">
+<!--Color Switcher Mockup-->
+<link href="css/color-switcher-design.css" rel="stylesheet">
+<!--Color Themes-->
+<link id="theme-color-file" href="css/color-themes/default-theme.css" rel="stylesheet">
+
+ <?php include "includes/favicon.php" ?>
+
+<!-- Responsive -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<style>
+    .row
+    {
+            flex-wrap: wrap !important;
+
+    }
+</style>
+</head>
+
+<body>
+<div class="page-wrapper">
+ 	
+    <!-- Preloader -->
+    <div class="preloader"></div>
+ 	
+    <!-- Main Header-->
+    <header class="main-header header-style-one">
+    
+        <!--Header Top-->
+        <div class="header-top">
+            <div class="auto-container">
+                <div class="clearfix">
+                    <!--Top Left-->
+                    <div class="top-left clearfix">
+                        <ul class="links clearfix">
+                            <li><a href="#"><span class="icon fa fa-map-marker"></span>Mumbai, India</a></li>
+                            <li><a href="#"><span class="icon fa fa-envelope"></span>vijay@agileteq.in, sales@agileteq.in</a></li>
+                        </ul>
+                    </div>
+
+                    <!--Top Right-->
+                    <div class="top-right pull-right">
+                        <div class="text">Welcome to Agile Technologies</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+        <!--Header-Upper-->
+        <div class="header-upper">
+            <div class="auto-container">
+                <div class="clearfix">
+                    
+                    <div class="pull-left logo-box">
+                        <div class="logo"><a href="index.php"><img src="image/agilelogo.png" alt="Agile Technologies" title=""></a></div>
+                    </div>
+                    
+                    <div class="pull-right upper-right clearfix">
+                        
+                        <!--Info Box-->
+                        <div class="upper-column info-box">
+                            <div class="icon-box"><span class="flaticon-clock-2"></span></div>
+                            <ul>
+                                <li><strong>09:30 am - 06:30 pm</strong></li>
+                                <li>Business Hours</li>
+                            </ul>
+                        </div>
+                        
+                        <!--Info Box-->
+                        <div class="upper-column info-box">
+                            <div class="icon-box"><span class="flaticon-phone-call"></span></div>
+                            <ul>
+                                <li><strong>+91 900 4520 912</strong></li>
+                                 <li><strong>+91 845 4099 500 </strong></li>
+                            </ul>
+                        </div>
+                        
+                        <!--Info Box-->
+                        <div class="upper-column info-box">
+                            <!--<ul class="social-nav">-->
+                            <!--    <li><a href="#"><span class="fa fa-facebook-f"></span></a></li>-->
+                            <!--    <li><a href="#"><span class="fa fa-instagram"></span></a></li>-->
+                            <!--    <li><a href="#"><span class="fa fa-linkedin"></span></a></li>-->
+                            <!--</ul>-->
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+        <!--End Header Upper-->
+        
+        <!--Header Lower-->
+        <div class="header-lower">
+            
+            <div class="auto-container mod-container">
+                <div class="nav-outer clearfix">
+
+                    <!-- Main Menu -->
+					<nav class="main-menu navbar-expand-md">
+						<div class="navbar-header">
+							<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+							</button>
+						</div>
+						
+                            <div class="navbar-collapse collapse clearfix" id="navbarSupportedContent">
+                                <ul class="navigation clearfix">
+                                    <li ><a href="index.php">Home</a>
+                                        <!--<ul>-->
+                                        <!--    <li><a href="index.html">Homepage One</a></li>-->
+                                        <!--    <li><a href="index-2.html">Homepage Two</a></li>-->
+                                        <!--    <li><a href="index-3.html">Homepage Three</a></li>-->
+                                        <!--    <li><a href="index-4.html">Homepage four</a></li>-->
+                                        <!--    <li><a href="index-5.html">Homepage Five</a></li>-->
+                                        <!--    <li><a href="index-6.html">Homepage Six</a></li>-->
+                                        <!--    <li class="dropdown"><a href="#">Header Styles</a>-->
+                                        <!--        <ul>-->
+                                        <!--            <li><a href="index.html">Header Style One</a></li>-->
+                                        <!--            <li><a href="index-2.html">Header Style Two</a></li>-->
+                                        <!--            <li><a href="index-3.html">Header Style Three</a></li>-->
+                                        <!--            <li><a href="index-4.html">Header Style Four</a></li>-->
+                                        <!--            <li><a href="index-5.html">Header Style Five</a></li>-->
+                                        <!--            <li><a href="index-6.html">Header Style Six</a></li>-->
+                                        <!--        </ul>-->
+                                        <!--    </li>-->
+                                        <!--</ul>-->
+                                    </li>
+                                    <li ><a href="aboutus.php">About us</a>
+              <!--                          <ul>-->
+              <!--                              <li><a href="#">About</a></li>-->
+                                            <!--<li><a href="price.html">Price</a></li>-->
+                                            <!--<li><a href="faq.html">Faq's</a></li>-->
+                                            <!--<li><a href="testimonial.html">Testimonial</a></li>-->
+                                            <!--<li><a href="comming-soon.html">Comming Soon</a></li>-->
+                                            <!--<li><a href="error-page.html">Error Page</a></li>-->
+              <!--                              <li><a href="team.html">Team</a></li>-->
+              <!--                              <li><a href="#">Team Single</a></li>-->
+              <!--                          </ul>-->
+                                    </li>
+                                     <li class="dropdown"><a href="#">Products</a>
+                                        <ul>
+                                           
+                                            <li class="dropdown"><a href="#">Centrifuge</a>
+                                                <ul>
+                                                    <li><a href="centrif.php">Centrif G | (General Purpose Centrifuge)</a></li>
+                                                     <li><a href="invitron.php">Invitron H | (IVF Lab Centrifuge)</a></li>
+                                                      <li><a href="labortatorycentrifuge.php">Labortatory Centrifuge</a></li>
+                                                      <li><a href="refrigeratedlabortatorycentrifuge.php">Refrigerated Labortatory Centrifuge</a></li>
+                                                        <li><a href="bloodbankcentrifuge.php">Heavy Duty Centrifuge (Blood Bank)</a></li>
+                                                      <!--<li><a href="bloodbankandhospitalcentrifuge.php">Heavy Duty Blood Bank & Hospital Centrifuge</a></li>-->
+                                                          <!--<li><a href="#">Centriteq H/R</a></li>-->
+                                                   
+                                                </ul>
+                                            </li>
+                                                <li class="dropdown"><a href="#">Blood Bank Instruments</a>
+                                                <ul class="submenu">
+                                                    <li><a href="bloodcollectionmonitor.php">Blood Collection Monitor</a></li>
+                                                     <!--<li><a href="#">Perfectron C | Blood Bag Centrifuge</a></li>-->
+                                                      <li><a href="weighingscale.php">Blood Bank Weighing Scale</a></li>
+                                                      <li><a href="plasmaexpressor.php">Plasma Extractor / Expressor</a></li>
+                                                        
+                                                      <!--<li><a href="bloodbankcentrifuge.php">Blood Bank Centrifuge</a></li>-->
+                                                          <li><a href="bloodbankrefrigerator.php">Blood Bank Refrigerator</a></li>
+                                                            <!--<li><a href="#">Blood Bank Centrifuge</a></li>-->
+                                                          <li><a href="bloodbagtubesealer.php">Blood Bag Tube Sealer</a></li>
+                                                            <li><a href="blooddonorcouch.php">Blood Donor Couch</a></li>
+                                                            <li><a href="bloodbank-refrigerated-centrifuge.php">Blood Bank Refrigerated Centrifuge</a></li>
+                                                          <li><a href="thawingbath.php">Plasma thawing Bath</a></li>
+                                                            <li><a href="plasmafreezer.php">Plasma Freezer -40'C</a></li>
+                                                          <li><a href="plateletsincubator.php">Platelet Incubator</a></li>
+                                                            <li><a href="ultralowfreezer.php">-80'C Ultra Low Freezer</a></li>
+                                                              <li><a href="rhviewbox.php">Rh View Box</a></li>
+                                                            <li><a href="cryobath.php">Cryobath</a></li>
+                                                            <li><a href="bloodbagtubestriper.php">Blood Bag Tube Striper</a></li>
+                                                </ul>
+                                            </li>
+                                                <li class="dropdown"><a href="#">Shakers</a>
+                                                <ul>
+                                                  <li><a href="openairshakers.php">Open Type Rotary Shakers</a></li>
+                                                      <li><a href="temperaturecontrolledshakers.php">Temperature controlled Shakers</a></li>
+                                                          <li><a href="stackableshakingincubator.php">Stackable Shaking Incubator</a></li>
+                                                          <li><a href="lgtemperaturecontrolledshakers.php">Large Volume Temperature Controlled Shakers</a></li>
+                                                   
+                                                </ul>
+                                            </li>
+                                                        <li class="dropdown"><a href="#">Laboratory & Research Instruments</a>
+                                                    
+                                                <ul class="dropdown">
+                                                    <li><a href="lab-autoclaves.php">Laboratory Premium autoclaves</a></li>
+                                                     <li><a href="biosafetycabinets.php">Biological Safety Cabinets</a></li>
+                                                    <li class="dropdown"><a href="#">Incubators</a>
+                                                <ul class="topss">
+                                                    <li><a href="bacteriologicalincubator.php">Bacteriological Incubator</a></li>
+                                                     <li><a href="bodincubator.php">B.O.D Incubator</a></li>
+                                                      <li><a href="coolingincubator.php">Cooling Incubator</a></li>
+                                                      <li><a href="waterbathshaker.php">Water Bath Incubator Shaker [Metabolic Shaker]</a></li>
+                                                   
+                                                </ul>
+                                            </li>
+                                                      <li><a href="laboratoryoven.php">Laboratory Oven</a></li>
+                                                      <li><a href="hot-air-oven.php">Hot Air Oven</a></li>
+                                                     
+                                                            <li><a href="environmentchambers.php">Environmental Test Chambers / Stability Chambers</a></li>
+                                                         
+                                                </ul>
+                                            </li>
+                                                 <li class="dropdown"><a href="#">Bioreactor / Utilities</a>
+                                                <ul>
+                                                    <li><a href="bioreactor.php">Laboratory Autoclavable Bioreactor</a></li>
+                                                     <li><a href="biorac.php">BioRac I</a></li>
+                                                      <li><a href="bioprocesssoftwarecontrol.php">Advanced Bioprocess Software Control</a></li>
+                                                      <li><a href="glasswarewasheranddrier.php">Automatic Laboratory Glassware washer and drier</a></li>
+                                                   
+                                                </ul>
+                                            </li>
+                                          
+                                         
+                                        </ul>
+                                    </li>
+                                    <li ><a href="customerservices.php">Customer Services</a>
+                                        <!--<ul>-->
+                                        <!--    <li><a href="services.html">Services</a></li>-->
+                                        <!--    <li><a href="#">Services Single</a></li>-->
+                                        <!--</ul>-->
+                                    </li>
+                                     <li ><a href="testimonials.php">Testimonials</a>
+                                        <!--<ul>-->
+                                        <!--    <li><a href="services.html">Services</a></li>-->
+                                        <!--    <li><a href="#">Services Single</a></li>-->
+                                        <!--</ul>-->
+                                    </li>
+                                    <li ><a href="contact.php">Contact</a>
+                                        <!--<ul>-->
+                                        <!--    <li><a href="services.html">Services</a></li>-->
+                                        <!--    <li><a href="#">Services Single</a></li>-->
+                                        <!--</ul>-->
+                                    </li>
+                                   
+
+                                    <!--<li class="dropdown has-mega-menu"><a href="#">Test</a>-->
+                                    <!--    <div class="mega-menu">-->
+                                    <!--        <div class="mega-menu-bar row clearfix">-->
+                                    <!--            <div class="column col-lg-4 col-md-4 col-sm-12">-->
+                                    <!--                <h3>About Us</h3>-->
+                                    <!--                <ul>-->
+                                    <!--                    <li><a href="team.html">Team</a></li>-->
+                                    <!--                    <li><a href="#">Team Single</a></li>-->
+                                    <!--                    <li><a href="testimonials.html">Testimonial</a></li>-->
+                                    <!--                    <li><a href="faq.html">FAQ's</a></li>-->
+                                    <!--                    <li><a href="comming-soon.html">Coming Soon</a></li>-->
+                                    <!--                </ul>-->
+                                    <!--            </div>-->
+                                    <!--            <div class="column col-lg-4 col-md-4 col-sm-12">-->
+                                    <!--                <h3>Solutions</h3>-->
+                                    <!--                <ul>-->
+                                    <!--                    <li><a href="#">Solutions</a></li>-->
+                                    <!--                    <li><a href="#">Chemical Engineering</a></li>-->
+                                    <!--                    <li><a href="#">Energy & Power Engineering</a></li>-->
+                                    <!--                    <li><a href="#">Oil & Gas Engineering</a></li>-->
+                                    <!--                    <li><a href="#">Civil Engineering</a></li>-->
+                                    <!--                </ul>-->
+                                    <!--            </div>-->
+                                    <!--            <div class="column col-lg-4 col-md-4 col-sm-12">-->
+                                    <!--                <h3>Blog</h3>-->
+                                    <!--                <ul>-->
+                                    <!--                    <li><a href="blog.html">Our Blog</a></li>-->
+                                    <!--                    <li><a href="blog-classic.html">Blog Classic</a></li>-->
+                                    <!--                    <li><a href="blog-left-sidebar.html">Blog Left Sidebar</a></li>-->
+                                    <!--                    <li><a href="blog-right-sidebar.html">Blog Right Sidebar</a></li>-->
+                                    <!--                    <li><a href="#">Blog Details</a></li>-->
+                                    <!--                </ul>-->
+                                    <!--            </div>-->
+                                                
+                                    <!--        </div>-->
+                                    <!--    </div>-->
+                                    <!--</li>-->
+
+                                 </ul>
+                            </div>
+					</nav>
+					<!-- Main Menu End-->
+
+                    <div class="outer-box clearfix">
+                        
+                        <!--Search Box-->
+                        <!--<div class="search-box-outer">-->
+                        <!--    <div class="dropdown">-->
+                        <!--        <button class="search-box-btn dropdown-toggle" type="button" id="dropdownMenu3" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span class="fa fa-search"></span></button>-->
+                        <!--        <ul class="dropdown-menu pull-right search-panel" aria-labelledby="dropdownMenu3">-->
+                        <!--            <li class="panel-outer">-->
+                        <!--                <div class="form-container">-->
+                        <!--                    <form method="post" action="blog.html">-->
+                        <!--                        <div class="form-group">-->
+                        <!--                            <input type="search" name="field-name" value="" placeholder="Search Here" required>-->
+                        <!--                            <button type="submit" class="search-btn"><span class="fa fa-search"></span></button>-->
+                        <!--                        </div>-->
+                        <!--                    </form>-->
+                        <!--                </div>-->
+                        <!--            </li>-->
+                        <!--        </ul>-->
+                        <!--    </div>-->
+                        <!--</div>-->
+                        
+                        <!--<div class="advisor-box">-->
+                        <!--    <a class="theme-btn advisor-btn" href="pdfs/bod-incubator.pdf" download>Download catalogue in products</a>-->
+                        <!--</div>-->
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--End Header Lower-->
+        
+    
+    </header>
+
+
+	<!--Page Title-->
+    <section class="page-title" style="background-image:url(image/innerbanner.jpg)">
+    	<div class="auto-container">
+        	<h1>B.O.D Incubator</h1>
+            <ul class="page-breadcrumb">
+            	<li><a href="index.php">HOME</a></li>
+                <li>B.O.D Incubator</li>
+            </ul>
+        </div>
+    </section>
+    <!--End Page Title-->
+    
+     <!--Factory Section-->
+    <!--<section class="factory-section">-->
+    <!--	<div class="auto-container">-->
+    <!--    	<div class="row clearfix">-->
+            	
+    <!--            <div class="content-column col-lg-7 col-md-12 col-sm-12 mb-2">-->
+    <!--            	<div class="inner-column">-->
+                    	<!--<div class="icons-box">-->
+                     <!--   	<span class="icon flaticon-factory"></span>-->
+                     <!--       <span class="icon fa fa-bolt"></span>-->
+                     <!--       <span class="icon flaticon-home-2"></span>-->
+                     <!--   </div>-->
+    <!--                    <h2>B.O.D Incubator</h2>-->
+    <!--                    <div class="text">Suitable for removing cellular components (plasma, platelets) from the collection container Manual module features The front panel is spring-loaded to provide constant force to the vessel, causing fluid to flow. Vertical orientation compression plate with a long life span. The equipment is composed of non-metal that may be cleaned with sanitizers. The base section and vertical area have been constructed to become more sturdy and long-lasting. Expressing blood products through storage bags with a parallel flexi glass compressor plate, it's front glass should just be ﬁrmly attached. Simple, light, and simple to operate.</div>-->
+						<!--<a href="#" class="theme-btn btn-style-one">Factory Overview</a>-->
+    <!--                </div>-->
+    <!--            </div>-->
+                
+    <!--            <div class="video-column col-lg-5 col-md-12 col-sm-12">-->
+    <!--            	<div class="inner-column">-->
+                    	<!--Video Box-->
+    <!--                    <div class="video-box">-->
+    <!--                        <figure class="image">-->
+    <!--                            <img src="image/expressers.jpg" alt="">-->
+    <!--                        </figure>-->
+                         
+    <!--                    </div>-->
+    <!--                </div>-->
+    <!--            </div>-->
+                
+    <!--        </div>-->
+    <!--    </div>-->
+    <!--</section>-->
+    <!--End Factory Section-->
+    
+      <!--Sidebar Page Container-->
+    <div class="sidebar-page-container">
+    	<div class="auto-container">
+        	<div class="row clearfix">
+            	
+                <!--Sidebar Side-->
+                <div class="sidebar-side col-lg-8 col-md-12 col-sm-12">
+                	<aside class="sidebar default-sidebar">
+						
+                        <!--Blog Category Widget-->
+                        <div class="sidebar-widget sidebar-blog-category">
+                            <ul class="blog-cat">
+                           <li><a href="#">TEMPERATURE RANGE:+5 c to +60 c, TEMP. ACCURACY :+0.5 c, TEMP. UNIFORMITY :+0.5 c.</a></li>
+                               
+                                <li><a href="#">Double walled in construction. Gap between the two walls filled with high quality Polyurethane Foam (PUF).</a></li>
+                                <li><a href="#">Outer Chamber made of Stainless Steel 304 grade [20 swg.] and inner chamber made of Stainless Steel LM-304 grade [20 swg.]  Mirror finish</a>
+                                <li><a href="#">Incorporated with Microprocessor based auto tunning type PID Temperature Indicating Controller with Dual Display for Set & Process Value indication. In the event of power of failure, Non-Volatile memory allows chamber to return to original set point when power is restored.</a></li>
+                                <li><a href="#">A highly accurate Pt-100 3 wire RTD sensor is used for sensing of Temperature. DIGITAL High Temperature Safety cut off provided.</a></li>
+                                <li><a href="#">Full length inner acrylic door and outside metal door with solid Stainless lock & key Provided.</a></li>
+                                <li><a href="#">Food grade Silicon Gasket fitted on the chamber and Magnetic Gasket fitted on outer metal door ensures zero leakage between the door & the Chamber.</a></li>
+                                <li><a href="#">Provided with a motor - blower arrangement at the back for  forced air circulation (2 nos. for 800 Ltrs. Capacity) to ascertain temperature uniformity within the chamber.</a></li>
+                                <li><a href="#">Hermetically sealed CFC/HCFC Free Emerson Make Compressor unit utilizing R-134 A an eco-friendly refrigerant with electronic time relay to safeguard the Compressor.</a></li>
+                                <li><a href="#">Front lockable & back free heavy duty caster wheels provided  for easy moveability.</a></li>
+                                <li><a href="#">Rod type Shelves provided are made of Stainless Steel.</a></li>
+                                <li><a href="#">Provided with Validation Documents.</a></li>
+                                <li><a href="#">Electrically operated on 230 V Ac, 50 Hz. Single Phase Supply.</a></li>
+                            </ul>
+                        </div>
+               
+                    </aside>
+                </div>
+                
+                <!--Content Side-->
+                <div class="content-side col-lg-4 col-md-12 col-sm-12">
+                	<div class="service-single">
+						<div class="inner-box">
+						      <div class="image">
+                            	<img src="image/bodimg2.png" alt="BOD incubator">
+                            </div>
+							<div class="image">
+                            	<img src="image/bodimg1.png" alt="BOD incubator" style="margin-top:30px">
+                            </div>
+                          
+           
+                        </div>
+                    </div>
+                </div>
+            
+            </div>
+        </div>
+    </div>
+    
+    <!--Cart Section-->
+    <section class="cart-section">
+        <div class="auto-container">
+            	<div class="sec-title centered">
+            	<!--<div class="title">Our Services</div>-->
+                <h2>Technical Specifications Of B.O.D Incubator</h2>
+                <div class="seperater"></div>
+            </div>
+
+            <!--Cart Outer-->
+            <div class="cart-outer">
+                <div class="table-outer">
+                    <table class="cart-table">
+                        <thead class="cart-header">
+                            <tr>
+                            
+                            	<th class="prod-column">CAPACITY</th>
+                                <th class="price">INTERNAL DIMENSION W X D Ht.(mm)</th>
+                                <th class="price">EXTERNAL DIMENSION W X D Ht</th>
+                                <th class="price">SHELVES</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            	<tr>
+                                <td><h4 class="prod-title">3 Cu. Ft.(90 Ltrs)</h4></td>
+                                <td class="total">450 x 450 x 450</td>
+                                <td class="total">640 x 860 x 1250</td>
+                                <td class="total">02</td>
+                            </tr>
+                            	<tr>
+                                <td><h4 class="prod-title">4 Cu. Ft. (120 Ltrs)</h4></td>
+                                <td class="total">450 x 450 x 600</td>
+                                <td class="total">640 x 930 x 1530 </td>
+                                <td class="total">02</td>
+                            </tr>
+                            	<tr>
+                                <td><h4 class="prod-title">6 Cu. Ft. (165 Ltrs)</h4></td>
+                                <td class="total">500 x 500 x 700 </td>
+                                <td class="total">690 x 970 x 1600 </td>
+                                <td class="total">02</td>
+                            </tr>
+                            	<tr>
+                                <td><h4 class="prod-title">10 Cu. Ft. (280 Ltrs)</h4></td>
+                                <td class="total">550 x 550 x 900 </td>
+                                <td class="total">740 x 970 1850 </td>
+                                <td class="total">03</td>
+                            </tr>
+                            	<tr>
+                                <td><h4 class="prod-title">12 Cu. Ft. (324 Ltrs)</h4></td>
+                                <td class="total">600 x 600 x 900 </td>
+                                <td class="total">850 x 1000 x 1850 </td>
+                                <td class="total">03</td>
+                            </tr>
+                               	<tr>
+                                <td><h4 class="prod-title">16 Cu. Ft. (440 Ltrs)</h4></td>
+                                <td class="total">600 x 600 x 1250 </td>
+                                <td class="total">850 x 1000 x 2150 </td>
+                                <td class="total">04</td>
+                            </tr>
+                            	<tr>
+                                <td><h4 class="prod-title">29 Cu. Ft. (800 Ltrs)</h4></td>
+                                <td class="total">800 x 800 x 1250</td>
+                                <td class="total">990 x 1350 x 2150</td>
+                                <td class="total">05</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+
+
+			</div>
+
+        </div>
+    </section>
+    <!--End Cart Section-->
+    
+  <?php include "includes/footer.php" ?>
+</div>    
+<!--End pagewrapper-->
+
+<!--Scroll to top-->
+<div class="scroll-to-top scroll-to-target" data-target=".main-header"><span class="icon fa fa-angle-double-up"></span></div>
+
+
+
+<script src="js/jquery.js"></script> 
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.fancybox.js"></script>
+<script src="js/owl.js"></script>
+<script src="js/appear.js"></script>
+<script src="js/jquery-ui.js"></script>
+<script src="js/jquery.bootstrap-touchspin.js"></script>
+<script src="js/script.js"></script>
+<script src="js/color-settings.js"></script>
+
+</body>
+</html>
